@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Assess03_Bugay</string>
+    <string name="name">Name:</string>
+    <string name="enter_your_name">Enter your Name:</string>
+    <string name="birthdate">Birthdate:</string>
+    <string name="mm_dd_yyyy">mm/dd/yyyy</string>
+    <string name="sex_male_or_female">Sex: (Male or Female):</string>
+    <string name="next">NEXT</string>
+    <string name="back">BACK</string>
+    <string-array name="sex">
+        <item> Male </item>
+        <item>Female</item>
+    </string-array>
+</resources>
